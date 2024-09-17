@@ -34,6 +34,7 @@ int sizeOfStr(char* str)
     return size;
 
 }
+
 int validationForNames(char* nameOfLine, char* nameOfPoint, int sizeOfNameOfLine, int sizeOfNameOfPoint)
 {
 
@@ -65,6 +66,7 @@ int validationForNames(char* nameOfLine, char* nameOfPoint, int sizeOfNameOfLine
     return a;
 
 }
+
 void determiningTheTypeOfQuadrilateral(double A1, double B1, double C1, double A2, double B2, double C2, double A3, double B3, double C3, double A4, double B4, double C4)
 {
 
@@ -221,6 +223,7 @@ void determiningTheTypeOfQuadrilateral(double A1, double B1, double C1, double A
     }
 
 }
+
 void findingTangent(double x, double y, double A, double B, double C)
 {
 
@@ -291,6 +294,7 @@ void findingTangent(double x, double y, double A, double B, double C)
     }
 
 }
+
 void findingHeights(double x1, double y1, double x2, double y2, double x3, double y3)
 {
     //We determine the coefficients in front of "x" and "y", and the free term for a line defined by two points
@@ -771,6 +775,7 @@ void findingHeights(double x1, double y1, double x2, double y2, double x3, doubl
     }
 
 }
+
 void findingMedians(double x1, double y1, double x2, double y2, double x3, double y3)
 {
     //We determine the coefficients in front of "x" and "y", and the free term for a line defined by two points
@@ -1259,6 +1264,7 @@ void findingMedians(double x1, double y1, double x2, double y2, double x3, doubl
     }
 
 }
+
 void findIntersectionPointsOfParabolaAndLine(double A1, double B1, double C1, double A2, double B2, double C2)
 {
 
@@ -1325,6 +1331,7 @@ void findIntersectionPointsOfParabolaAndLine(double A1, double B1, double C1, do
     }
 
 }
+
 void findIntersectionPointOfTwoLines(double A1, double B1, double C1, double A2, double B2, double C2)
 {
 
@@ -1361,6 +1368,7 @@ void findIntersectionPointOfTwoLines(double A1, double B1, double C1, double A2,
     }
 
 }
+
 void perpendicularLineThroughPoint(double x, double y, double A, double B, double C)
 {
     if (A == 0 && B == 0) //We check if it is entered a line
@@ -1461,6 +1469,7 @@ void perpendicularLineThroughPoint(double x, double y, double A, double B, doubl
     }
 
 }
+
 void findingBisectors(double x1, double y1, double x2, double y2, double x3, double y3)
 {
 
@@ -1503,9 +1512,10 @@ void findingBisectors(double x1, double y1, double x2, double y2, double x3, dou
     }
 
 }
+
 void parallelLineThroughPoint(double x, double y, double A, double B, double C)
 {
-    if (A == 0 && B == 0) //We check if it is entered à line
+    if (A == 0 && B == 0) //We check if it is entered Ã  line
     {
         std::cout << "Incorrect input";
     }
@@ -1606,12 +1616,14 @@ void parallelLineThroughPoint(double x, double y, double A, double B, double C)
     }
 
 }
+
 bool isPointOnLine(double x, double y, double A, double B, double C)
 {
     //Direct check if a point lies on line
     return A * x + B * y + C == 0;
 
 }
+
 int main()
 {
 
@@ -1659,7 +1671,7 @@ int main()
 
             bool hypothesis1 = validationForNames(nameOfLine, nameOfPoint, sizeOfNameOfLine, sizeOfNameOfPoint);
 
-            if(hypothesis1 == 0)
+            if (hypothesis1 == 0)
             {
 
                 std::cout << "Invalid name/s for the point/line" << std::endl;
@@ -1670,7 +1682,7 @@ int main()
             double x = 0;
             double y = 0;
 
-            std::cout << "Enter the coordinates of the point " << nameOfPoint <<std::endl;
+            std::cout << "Enter the coordinates of the point " << nameOfPoint << std::endl;
             std::cin >> x;
             std::cin >> y;
 
@@ -1688,7 +1700,7 @@ int main()
             if (hypothesis2 == 1)
             {
 
-                std::cout << "The point "<< nameOfPoint <<" lies on the line "<< nameOfLine << std::endl;
+                std::cout << "The point " << nameOfPoint << " lies on the line " << nameOfLine << std::endl;
 
             }
             else
@@ -1994,7 +2006,7 @@ int main()
             double B1 = 0;
             double C1 = 0;
 
-            std::cout << "Enter the coefficients of the parabola "<< nameOfLParabola << std::endl;
+            std::cout << "Enter the coefficients of the parabola " << nameOfLParabola << std::endl;
             std::cin >> A1;
             std::cin >> B1;
             std::cin >> C1;
